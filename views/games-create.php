@@ -31,11 +31,16 @@ require_once __DIR__ . '/../config/conn.php';
                 <input type="date" name="release_jaar" class="" required>
                 <label>status:</label>
                 <select name="status">
+                    
                     <option></option>
                 </select>
                 <label>Rating:</label>
                 <select name="rating">
-                    <option></option>
+                    <option value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
                 </select>
                 <label>Notitie:</label>
                 <textarea name="notitie"></textarea>
