@@ -6,15 +6,8 @@
 
 require_once 'config/conn.php';
 ?>
-<!DOCTYPE html>
-<html lang="nl">
 
-<head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-    <title>GameSpark</title>
-    <link href="assets/style.css" rel="stylesheet">
-</head>
+<?php include "includes/head.php"; ?>
 
 <body>
     <header>
@@ -26,7 +19,7 @@ require_once 'config/conn.php';
     <main id="app"></main>
     <div id="toasts"></div>
 
-    <script src="assets/functions.js"></script>
+    <?php include "includes/footer.php"; ?>
 </body>
 
 </html>
