@@ -17,6 +17,32 @@ require_once __DIR__ . '/../config/conn.php';
             <div>
                 <label>Naam:</label>
                 <input type="text" name="naam" class="" required>
+                <label>URL:</label>
+                <input type="text" name="url" class="" required>
+                <label>Platform:</label>
+                <select name="platform">
+                    <option></option>
+                </select>
+                <label>Genre:</label>
+                <select name="genre">
+                    <option></option>
+                </select>
+                <label>release jaar:</label>
+                <input type="date" name="release_jaar" class="" required>
+                <label>status:</label>
+                <select name="status">
+                    <option></option>
+                </select>
+                <label>Rating:</label>
+                <select name="rating">
+                    <option></option>
+                </select>
+                <label>Notitie:</label>
+                <textarea name="notitie"></textarea>
+                <label>Aangeraden door:</label>
+                <input type="text" name="url" class="" required>
+                <br><br>
+                <input type="submit" name="Aanmaken">
             </div>
         </form>
     </main>
