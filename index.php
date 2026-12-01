@@ -11,12 +11,10 @@ require_once 'config/conn.php';
 
 <body>
     <?php include "includes/header.php"; ?>
-    <main id="app">
+    <main>
+        <a class="" href="views/games-create.php">Game aanmaken</a>
 
     </main>
-    <div id="toasts">
-        
-    </div>
 
     <?php include "includes/footer.php"; ?>
 </body>
